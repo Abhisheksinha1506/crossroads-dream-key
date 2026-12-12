@@ -1,0 +1,8 @@
+adventure
+point-and-click
+puzzle
+retro
+russian
+browser-game
+html5-canvas
+javascript

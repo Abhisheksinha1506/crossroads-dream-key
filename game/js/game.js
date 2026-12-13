@@ -73,13 +73,15 @@
     RENDER.draw({ scene: null, msg: '', inv: [], score: 0, flags: {} });
     const ctx = cv.getContext('2d');
     ctx.fillStyle = 'rgba(0,0,0,0.75)'; ctx.fillRect(0, 0, 640, 440);
-    ctx.fillStyle = '#ffd54f'; ctx.font = 'bold 30px monospace'; ctx.textAlign = 'center';
-    ctx.fillText('CROSSROADS DREAM KEY', 320, 160);
-    ctx.fillStyle = '#9575cd'; ctx.font = '13px monospace';
-    ctx.fillText('Find the key before you wake', 320, 184);
-    ctx.fillStyle = '#eceff1'; ctx.font = '12px monospace';
-    ['Click an object, then choose LOOK / TAKE / USE / GO', 'Select an inventory item to USE it on things', 'Find the shards, wake the machine, open the door'].forEach((l, i) => ctx.fillText(l, 320, 250 + i * 24));
-    ctx.fillStyle = '#66bb6a'; ctx.fillText('CLICK TO DREAM', 320, 340);
+    ctx.fillStyle = '#ffd54f'; ctx.font = 'bold 32px "Trebuchet MS",sans-serif'; ctx.textAlign = 'center';
+    ctx.fillText('CROSSROADS DREAM KEY', 320, 150);
+    ctx.fillStyle = '#9575cd'; ctx.font = 'italic 15px "Trebuchet MS",sans-serif';
+    ctx.fillText('Find the key before you wake', 320, 178);
+    ctx.fillStyle = '#c8d4e8'; ctx.font = '13px "Trebuchet MS",sans-serif';
+    ['Click an object, then choose LOOK / TAKE / USE / GO', 'Select an inventory item to USE it on things', 'Find the shards, wake the machine, open the door'].forEach((l, i) => ctx.fillText(l, 320, 250 + i * 26));
+    const pulse = 0.6 + 0.4 * Math.sin(Date.now() / 400);
+    ctx.globalAlpha = pulse; ctx.fillStyle = '#66bb6a'; ctx.font = 'bold 16px "Trebuchet MS",sans-serif';
+    ctx.fillText('CLICK TO DREAM', 320, 345); ctx.globalAlpha = 1;
   }
   function frame() {
     if (s.phase === 'title') title(); else draw();

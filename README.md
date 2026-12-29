@@ -8,6 +8,9 @@ A small dream adventure: search a crossroads, a chapel crypt and a hollow tree f
 
 **Play it:** https://crossroads-dream-key.vercel.app
 
+
+![crossroads-dream-key Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Eight locations straight from the script** — CROSSROADS hub,
